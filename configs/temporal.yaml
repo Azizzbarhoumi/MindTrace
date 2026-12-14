@@ -1,0 +1,4 @@
+# A2 Temporal agent
+window: 5                 # moving average over the last N entries
+slope_threshold: 0.15     # risk-score increase per entry that counts as worsening
+deterioration_min_entries: 3

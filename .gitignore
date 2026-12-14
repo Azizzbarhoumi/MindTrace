@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+
+# data and artefacts (large or licence-restricted)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/knowledge_base/manual/*
+!data/knowledge_base/manual/.gitkeep
+models/
+*.safetensors
+*.bin
+mlruns/
+wandb/
+
+# Retired UI drafts and the old Streamlit app (kept locally, not tracked)
+archive/
+
+.env
+*.sqlite
+*.db
+data/raw/
+data/processed/
+data/chroma/
+models/**/checkpoint-*/
+archive/
+frontend/node_modules/
+frontend/dist/
+.venv/
+__pycache__/

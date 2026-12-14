@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: mindtrace
+Version: 0.1.0
+Summary: Explainable mental-health screening and support assistant (academic project)
+Requires-Python: >=3.10

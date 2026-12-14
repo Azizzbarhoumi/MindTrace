@@ -1,0 +1,24 @@
+# A1 Classifier settings (filled in by the training thread)
+labels: [Normal, Stress, Anxiety, Depression, Suicidal]
+# Kaggle "Sentiment Analysis for Mental Health" -> 5 classes
+label_merge:
+  Normal: Normal
+  Stress: Stress
+  Anxiety: Anxiety
+  Depression: Depression
+  Suicidal: Suicidal
+  Bipolar: null              # decide: drop or merge (document the choice in the report)
+  Personality disorder: null
+base_model: mental/mental-bert-base-uncased   # gated on HF; interim model trained with --base-model distilbert-base-uncased
+max_length: 256
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.1
+  target_modules: [query, value]      # BERT/MentalBERT names; DistilBERT uses [q_lin, v_lin]
+train:
+  epochs: 3
+  batch_size: 16
+  lr: 2.0e-4
+  seed: 42
+output_dir: models/classifier

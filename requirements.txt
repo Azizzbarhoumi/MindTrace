@@ -1,0 +1,32 @@
+# Core
+pyyaml>=6.0
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+requests>=2.31
+
+# A1 Classifier (LoRA fine-tuning; train on Colab/Kaggle GPU)
+torch>=2.2
+transformers>=4.44
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33
+
+# A3 Retriever (RAG)
+chromadb>=1.0
+pypdf>=4.0
+# optional, only if configs/rag.yaml embeddings.model is a sentence-transformers name:
+sentence-transformers>=3.0
+
+# A4 Explainer
+captum>=0.7
+
+# Agents, API, UI
+langgraph>=0.2
+langchain-core>=0.3
+fastapi>=0.111
+uvicorn[standard]>=0.30
+easyocr>=1.7
+
+# Dev
+pytest>=8.0

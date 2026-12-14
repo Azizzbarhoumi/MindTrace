@@ -1,0 +1,24 @@
+# Retrieval-augmented generation (A3 Retriever) settings
+knowledge_base:
+  docs_dir: data/knowledge_base/docs        # curated Markdown sources with YAML front matter
+  manual_dir: data/knowledge_base/manual    # PDFs / text you saved by hand (see sources.yaml)
+  sources_file: data/knowledge_base/sources.yaml
+
+chunking:
+  target_words: 400     # aim for ~300-500 words per chunk
+  max_words: 500
+  overlap_words: 60
+
+embeddings:
+  # "default" = Chroma's built-in ONNX all-MiniLM-L6-v2 (no torch needed, ~80 MB download).
+  # Any sentence-transformers model name also works, e.g. "sentence-transformers/all-MiniLM-L6-v2"
+  # or "sentence-transformers/all-mpnet-base-v2" (needs `pip install sentence-transformers`).
+  model: default
+
+index:
+  persist_dir: data/processed/chroma
+  collection: mindtrace_kb
+
+retrieval:
+  k: 4
+  max_distance: 0.75   # cosine distance; chunks further than this are dropped as off-topic

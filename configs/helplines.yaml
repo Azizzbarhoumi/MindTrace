@@ -1,0 +1,24 @@
+# Crisis helplines shown by the A6 Safety critic / A5 Response agent.
+#
+# !!! PLACEHOLDER - MUST BE VERIFIED BEFORE ANY DEMO !!!
+# Do NOT invent numbers. Fill these in only from an official source (e.g. the Tunisian
+# Ministry of Health, the national emergency services, or a WHO/IASP directory), and record
+# where and when you checked each one. Until `verified: true`, the app shows a generic
+# "contact local emergency services" message instead of a number.
+country: Tunisia
+verified: false
+last_checked: null        # e.g. 2026-12-16
+checked_by: null          # student name
+entries:
+  - name: "TODO: national emergency medical service"
+    number: "TODO-VERIFY"
+    hours: "TODO"
+    source_url: "TODO: official source URL"
+  - name: "TODO: mental health / psychological support line"
+    number: "TODO-VERIFY"
+    hours: "TODO"
+    source_url: "TODO: official source URL"
+fallback_message: >-
+  If you are in danger or thinking about ending your life, please contact your local
+  emergency services now, or go to the nearest emergency department. You can also reach
+  out to someone you trust and tell them how you feel.
